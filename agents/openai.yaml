@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Text Humanizer"
+  short_description: "Remove AI traces from English text so it reads human."
+  default_prompt: "Use $humanizer-en to humanize this text so it stops sounding like ChatGPT."
