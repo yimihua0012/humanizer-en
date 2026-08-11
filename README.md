@@ -1,6 +1,6 @@
 # AI Text Humanizer (humanizer-en)
 
-英文 AI 写作痕迹检测与改写技能：识别并移除英文文本中的 AI 写作痕迹，让输出读起来更像自然的人类写作，同时保留核心信息与预期语气（正式 / 随意 / 技术）。模式库基于 Wikipedia WikiProject AI Cleanup（Signs of AI writing），是 `humanizer-zh`（中文版）的英文对应技能。
+英文 AI 写作痕迹检测与改写技能：识别并移除英文文本中的 AI 写作痕迹，让输出读起来更像自然的人类写作，同时保留核心信息与预期语气（正式 / 随意 / 技术）。
 
 > 注意：本 README 是给人看的说明文档。Codex 运行时只读取 `SKILL.md`，不会加载本文件。
 
@@ -84,7 +84,7 @@ python scripts/scan_ai_patterns.py diff original.md rewritten.md
 
 - **超短文本（<50 词）**：照常扫描，不过度改写；本来就自然的直接说明并给一两条可选建议。
 - **代码 / Markdown 混合**：只扫描和改写正文，代码块、URL、邮件、数据字面量一律不动。
-- **多语言输入**：本技能只检测英文；中文建议使用 `humanizer-zh`，日 / 西 / 德 / 法暂无对应人化技能。
+- **多语言输入**：本技能只检测英文；
 
 ## 维护说明
 
